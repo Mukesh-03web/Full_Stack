@@ -1,0 +1,49 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 360px;
+  margin: auto;
+  padding: 20px;
+}
+
+.login-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-container label {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.login-container input {
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-container button {
+  padding: 10px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  opacity: 0.9;
+}
+
+.signup-text {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup-text span {
+  cursor: pointer;
+  text-decoration: underline;
+}

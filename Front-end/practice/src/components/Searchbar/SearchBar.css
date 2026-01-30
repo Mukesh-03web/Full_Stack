@@ -1,0 +1,94 @@
+
+.form-container {
+  display: flex;
+  align-items: center;
+  max-width: 900px;
+  margin: 24px auto 0;
+  padding: 0 16px;
+  position: relative; 
+}
+
+.input {
+  flex: 1;
+  height: 48px;
+  padding: 0 14px;
+  font-size: 18px;
+  color: #333;
+  border: 2px solid #272525;
+  border-right: none;
+  border-radius: 10px 0 0 10px;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #999;
+}
+
+.btn {
+  height: 48px;
+  padding: 0 22px;
+  font-size: 16px;
+  text-transform: capitalize;
+  border: 2px solid #272525;
+  background-color: #272525;
+  color: #fff;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #000;
+}
+
+.suggestions {
+  position: absolute;
+  top: 56px;
+  left: 16px;
+  right: 16px;
+  max-width: 900px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  list-style: none;
+  padding: 6px;
+  z-index: 10;
+}
+
+
+.suggestions li {
+  padding: 12px 14px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.15s ease;
+}
+
+.suggestions li:hover {
+  background-color: #f3f3f3;
+}
+
+@media (max-width: 600px) {
+  .form-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .input {
+    width: 100%;
+    border-radius: 10px;
+    border-right: 2px solid #272525;
+  }
+
+  .btn {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .suggestions {
+    top: 110px;
+    left: 16px;
+    right: 16px;
+  }
+}
